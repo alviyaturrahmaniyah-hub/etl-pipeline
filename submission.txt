@@ -1,0 +1,27 @@
+Project: ETL Pipeline Data Produk
+
+Deskripsi:
+Project ini merupakan implementasi pipeline ETL (Extract, Transform, Load) menggunakan Python.
+Data diambil dari file CSV, kemudian diproses menggunakan pandas untuk pembersihan dan transformasi data, lalu disimpan ke beberapa target output seperti file CSV, database, dan Google Sheets.
+
+Langkah menjalankan program ETL:
+1. Pastikan berada pada direktori utama project submission-pemda.
+2. Jalankan program utama dengan perintah:
+   python main.py
+
+Menjalankan unit testing:
+1. Pastikan berada di direktori root project.
+2. Jalankan seluruh unit test menggunakan pytest dengan perintah:
+   PYTHONPATH=. pytest
+
+Menjalankan test coverage:
+1. Pastikan pytest-cov sudah terinstal:
+   pip install pytest-cov
+2. Jalankan coverage test dengan perintah:
+   PYTHONPATH=. pytest --cov=.
+
+Google Sheets URL:
+https://docs.google.com/spreadsheets/d/18YfbcjEC9daLYCh09CcRYj8oUTTLOW9b3BLhs50imOU/edit?usp=sharing
+
+Catatan:
+- Isi Google Sheets dapat berbeda tergantung apakah program dijalankan melalui unit test atau melalui main.py
